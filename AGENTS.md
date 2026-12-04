@@ -31,6 +31,10 @@
 
 不满足上述条件的简单任务（单行修复、明确的单文件小改动、纯问答）直接处理，无需派生子 agent。
 
+## 本地配置与 PR 隔离（本地定制）
+
+> 详细规则见 [`.custom-config/local-pr-workflow.md`](.custom-config/local-pr-workflow.md)。本文件 `AGENTS.md` 也属于本地配置，不进入上游 PR。
+
 ## 其它
 
 - 跑 e2e、check 类任务时，由于控制台输出较多，将输出重定向到临时文件，只有在命令失败时，才去搜索错误

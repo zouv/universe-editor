@@ -1,0 +1,7 @@
+{
+  "upstreamRemote": "origin",
+  "forkRemote": "fork",
+  "baseBranch": "main",
+  "localOnlyPaths": [".claude/**", "AGENTS.md", ".custom-config/**"],
+  "localOnlyTrailer": "Local-Only"
+}
